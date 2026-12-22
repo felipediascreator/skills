@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rerecorded Lav Audio"
+  short_description: "Fit rerecorded lav narration into a DaVinci Resolve edit"
