@@ -17,3 +17,4 @@ npx skills@latest add mattpocock/skills --skill=<name>
 - **[software-factory](./software-factory/SKILL.md)**: Shared language for designing a software factory: the tasks it runs and the services it plugs into. Call it alongside a grilling session. User-invoked.
 - **[ea](./ea/SKILL.md)**: Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context. User-invoked.
 - **[perfect-docs](./perfect-docs/SKILL.md)**: The target state for a library's docs site: quick starts, Learn, Guides and Reference, one home per fact, concepts in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links and redirects.
+- **[rerecorded-lav-audio](./rerecorded-lav-audio/SKILL.md)**: Fit rerecorded lav narration into a DaVinci Resolve edit: each line where the original starts, camera audio removed underneath, timbre matched by EQ. Volume and render check still unproven.
